@@ -1,0 +1,11 @@
+Simulation replay
+players=2, ai=random, seed=1733390001
+P1 took 1 of 7 from P2; books +0
+P1 asked P2 for A – Nope! Go Fish!
+P1 took 1 of Q from P2; books +1
+P2 asked P1 for 3 – Nope! Go Fish!
+P1 took 2 of 5 from P2; books +1
+P1 asked P2 for 9 – Nope! Go Fish!
+Final books:
+P1:2
+P2:1

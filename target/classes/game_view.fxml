@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="GameController">
+    <top>
+        <HBox spacing="12">
+            <padding>
+                <Insets topRightBottomLeft="10"/>
+            </padding>
+            <children>
+                <Label text="Rank:"/>
+                <ComboBox fx:id="rankDropdown" prefWidth="140"/>
+                <Button fx:id="askButton" text="Ask"/>
+                <Label fx:id="deckCountLabel" text="Deck: 52"/>
+            </children>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="10">
+            <padding>
+                <Insets topRightBottomLeft="10"/>
+            </padding>
+            <children>
+                <Label text="Opponent" style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+                <HBox fx:id="opponentHandBox" spacing="8"/>
+                <Separator/>
+                <Label text="You" style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+                <HBox fx:id="playerHandBox" spacing="8"/>
+            </children>
+        </VBox>
+    </center>
+
+    <right>
+        <VBox spacing="8">
+            <padding>
+                <Insets topRightBottomLeft="10"/>
+            </padding>
+            <children>
+                <Label text="Books" style="-fx-font-weight: bold;"/>
+                <FlowPane fx:id="booksPane" hgap="6" vgap="6" prefWrapLength="160"/>
+            </children>
+        </VBox>
+    </right>
+
+    <left>
+        <VBox spacing="8">
+            <padding>
+                <Insets topRightBottomLeft="10"/>
+            </padding>
+            <children>
+                <Label text="Deck" style="-fx-font-weight: bold;"/>
+                <StackPane fx:id="deckPane" prefWidth="120" prefHeight="160">
+                    <children>
+                        <ImageView fx:id="deckImage" fitWidth="90" fitHeight="130" preserveRatio="true"/>
+                    </children>
+                </StackPane>
+            </children>
+        </VBox>
+    </left>
+
+    <bottom>
+        <VBox spacing="6">
+            <padding>
+                <Insets topRightBottomLeft="10"/>
+            </padding>
+            <children>
+                <Label text="Messages" style="-fx-font-weight: bold;"/>
+                <TextArea fx:id="messageArea" prefRowCount="6" wrapText="true" editable="false"/>
+            </children>
+        </VBox>
+    </bottom>
+</BorderPane>

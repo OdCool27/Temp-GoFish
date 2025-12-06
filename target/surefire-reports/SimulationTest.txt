@@ -1,0 +1,24 @@
+-------------------------------------------------------------------------------
+Test set: SimulationTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.076 s <<< FAILURE! -- in SimulationTest
+SimulationTest.manyGamesRunToCompletion_randomAI -- Time elapsed: 0.033 s <<< ERROR!
+java.lang.IllegalStateException: Invalid ask: player does not hold rank A
+	at Rules.assertValidAsk(Rules.java:26)
+	at GameEngine.handleTurn(GameEngine.java:105)
+	at SimulationTest.simulateGame(SimulationTest.java:48)
+	at SimulationTest.manyGamesRunToCompletion_randomAI(SimulationTest.java:64)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+SimulationTest.memoryAi_gamesRunToCompletion -- Time elapsed: 0.014 s <<< ERROR!
+java.lang.IllegalStateException: Invalid ask: player does not hold rank A
+	at Rules.assertValidAsk(Rules.java:26)
+	at GameEngine.handleTurn(GameEngine.java:105)
+	at SimulationTest.simulateGame(SimulationTest.java:48)
+	at SimulationTest.memoryAi_gamesRunToCompletion(SimulationTest.java:73)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+

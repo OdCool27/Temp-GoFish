@@ -1,0 +1,53 @@
+Simulation replay
+players=2, ai=random, seed=1765024810033
+P1 took 1 of 7 from P2; books +1
+P1 asked P2 for 3 – Nope! Go Fish!
+P2 asked P1 for 4 – Nope! Go Fish!
+P1 asked P2 for 2 – Nope! Go Fish!
+P2 asked P1 for 5 – Nope! Go Fish!
+P1 asked P2 for 8 – Nope! Go Fish!
+P2 asked P1 for 4 – Nope! Go Fish!
+P1 asked P2 for A – Nope! Go Fish!
+P2 took 1 of 5 from P1; books +1
+P2 took 1 of 3 from P1; books +1
+P2 asked P1 for J – Nope! Go Fish!
+P1 asked P2 for A – Nope! Go Fish!
+P2 took 1 of 8 from P1; books +1
+P2 took 1 of 10 from P1; books +1
+P2 asked P1 for Q – Nope! Go Fish!
+P1 asked P2 for A – Nope! Go Fish!
+P2 asked P1 for 9 – Nope! Go Fish!
+P1 asked P2 for A – Nope! Go Fish!
+P2 asked P1 for Q – Nope! Go Fish!
+P1 asked P2 for 10 – Nope! Go Fish!
+P2 asked P1 for 8 – Nope! Go Fish!
+P1 asked P2 for K – Nope! Go Fish!
+P2 asked P1 for 4 – Nope! Go Fish!
+P1 asked P2 for 7 – Nope! Go Fish!
+P2 asked P1 for 5 – Nope! Go Fish!
+P1 asked P2 for 7 – Nope! Go Fish!
+P2 asked P1 for 9 – Nope! Go Fish!
+P1 took 1 of 4 from P2; books +1
+P1 asked P2 for A – Nope! Go Fish!
+P2 asked P1 for 9 – Nope! Go Fish!
+P1 asked P2 for K – Nope! Go Fish!
+P2 took 1 of 6 from P1; books +1
+P2 asked P1 for 5 – Nope! Go Fish!
+P1 asked P2 for 10 – Nope! Go Fish!
+P2 asked P1 for 9 – Nope! Go Fish!
+P2 took 1 of J from P1; books +1
+P2 asked P1 for 5 – Nope! Go Fish!
+P1 took 1 of K from P2; books +1
+P1 asked P2 for 7 – Nope! Go Fish!
+P2 asked P1 for 5 – Nope! Go Fish!
+P1 asked P2 for 7 – Nope! Go Fish!
+P2 asked P1 for 5 – Nope! Go Fish!
+P1 took 1 of 4 from P2; books +1
+P1 took 1 of 7 from P2; books +1
+P1 asked P2 for 10 – Nope! Go Fish!
+P2 took 1 of 5 from P1; books +1
+P2 took 1 of 10 from P1; books +1
+P2 took 1 of 6 from P1; books +1
+Final books:
+P1:10
+P2:16
